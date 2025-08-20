@@ -1,0 +1,11 @@
+section {
+  background: #fafafa;
+  font-size: calc(1.2vw + 1.2vh);
+}
+h1 {
+  color: #2a7ae2;
+}
+blockquote {
+  font-style: italic;
+  color: #444;
+}
